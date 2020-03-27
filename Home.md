@@ -24,7 +24,7 @@ In this case, the client has 100€ to invest in a single company each week, you
 
 ## SUBMISSION
 
-By the end of the challenge, you should submit your results for evaluation by a member of our data science team by sending the notebook with your submission via mail to [xp.ds.labs@outlook.com](mailto:xp.ds.labs@outlook.com). 
+By the end of the challenge, you should submit your results for evaluation by a member of our data science team by replying to the email you initially received with the challenge and attach the notebook with your submission.
 
 You should always work with the newest version of the dataset at our Git ([https://github.com/dsu-xpand-it/DSU-Recruitment-Challenges](https://github.com/dsu-xpand-it/DSU-Recruitment-Challenges)) that you should clone or download at the beginning of your project. To help you structure your submission you can find in the repository a notebook template where you should present your code, results, and conclusions.
 
@@ -72,12 +72,11 @@ In the conclusions, you should enumerate the outcomes you got after completing t
 *   What are some advantages and disadvantages of your solution?
 *   What can be done as future work to improve your results?
 
-If you have any questions don’t hesitate to contact us: [xp.ds.labs@outlook.com](mailto:xp.ds.labs@outlook.com) 
-
-
+If you have any questions don’t hesitate to contact us.
 
 <p style="text-align: right">
 We wish you the best luck during the challenge and hope to see you soon in the office,</p>
+
 
 <p style="text-align: right">
 Xpand IT Data Science Team</p>
