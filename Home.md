@@ -3,7 +3,7 @@
 
 ## INTRODUCTION
 
-In this challenge, you will find a realistic and imperfect dataset. Your goal will be to solve one of the following presented problems and write a full report about your progress and findings just like you would for a client.
+In this challenge, you will find a realistic and imperfect dataset. Your goal will be to solve the following presented problem and write a full report about your progress and findings just like you would for a client.
 
 Your report should cover all steps of the process (business understanding, exploratory data analysis, modelling, among others). If you want, you can read more about the DS project flow at our website: [https://www.xpand-it.com/data-science-process/](https://www.xpand-it.com/data-science-process/).
 
@@ -12,7 +12,7 @@ Next, you will find a brief description of the dataset and a set of questions/gu
 
 ## DATASET
 
-Your goal will be to study the ‘Dow Jones Index Data Set’, which is a financial dataset with information from 30 largest companies in the stock exchanges in the USA. The dataset contains weekly historical data related to those companies from the first and second quarters of 2011. You can find the dataset at the Git repository.
+Your goal will be to study the ‘Dow Jones Index Data Set’, which is a financial dataset with information from the 30 largest companies in the stock exchange in the USA. The dataset contains weekly historical data related to those companies from the first and second quarters of 2011. You can find the dataset at the Git repository.
 
 
 ## THE PROBLEM
@@ -33,15 +33,15 @@ You will be evaluated according to your approach to the problem, how you answer 
 
 ## GUIDELINES
 
-To guide you during the challenge you can follow the next set of guidelines. Note that those guidelines have the purpose to help and take you in the right path, however, feel free to make your own guidelines and to take your conclusions.
+To guide you during the challenge you can follow the next set of guidelines. Note that those guidelines have the purpose to help you and guide you in the right direction. However, feel free to follow your approach and to take your conclusions.
 
 **Business Analysis**
 
-Here you should cover a brief analysis of what is Dow Jones Index, you can enumerate the main topics to take into account based upon the dataset provided as well as your understandings of the variables in the dataset.
+Here you should conduct a brief analysis of what is the Dow Jones Index. You can enumerate the main topics to take into account based upon the dataset provided as well as your understandings of the variables in the dataset.
 
 **Data Understanding**
 
-During your data understanding phase, you should focus on understanding what each variable holds, compute statistics and visualizations. Some questions that may guide your work follow:
+During your data understanding phase, you should focus on understanding what each variable represents, compute statistics and visualizations. Some questions that may guide your work follow:
 
 
 
@@ -63,7 +63,7 @@ In this phase, your main goal is to develop and describe your approach to the so
 
 **Conclusions**
 
-In the conclusions, you should enumerate the outcomes you got after completing the challenge.
+In the conclusions, you should enumerate the conclusions you arrived after completing the challenge.
 
 
 
